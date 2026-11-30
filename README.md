@@ -28,12 +28,12 @@ Entry-level Software Engineer specializing in backend development with **Java, S
 
 #### Full Stack Web Development Intern (Remote) — *Edunet Foundation (AICTE)*
 *2025*
-* Built responsive frontend components and RESTful CRUD backend endpoints using **MongoDB, Express.js, React.js, and Node.js**.
-* Integrated APIs, tested data flows, and resolved application bugs across full-stack workflows.
+- Built responsive frontend components and RESTful CRUD backend endpoints using **MongoDB, Express.js, React.js, and Node.js**.
+- Integrated APIs, tested data flows, and resolved application bugs across full-stack workflows.
 
 #### AI Intern — *Microsoft & SAP TechSaksham Program*
 *2025*
-* Completed hands-on machine learning modules, data preprocessing, and supervised model evaluation using **Python**.
+- Completed hands-on machine learning modules, data preprocessing, and supervised model evaluation using **Python**.
 
 ---
 
@@ -41,22 +41,22 @@ Entry-level Software Engineer specializing in backend development with **Java, S
 
 #### 1. E-Commerce Backend REST API
 **Stack:** Java · Spring Boot · Spring Data JPA · Hibernate · MySQL · Postman
-* Architected a backend service modeling 5 core domain entities across 6 normalized MySQL tables.
-* Implemented atomic transactional checkout workflows and 15+ RESTful endpoints.
-* Validated API reliability and latency across 20+ Postman test cases, achieving sub-100 ms local response times.
+- Architected a backend service modeling 5 core domain entities across 6 normalized MySQL tables.
+- Implemented atomic transactional checkout workflows and 15+ RESTful endpoints.
+- Validated API reliability and latency across 20+ Postman test cases, achieving sub-100 ms local response times.
 
 #### 2. Smart Banking System with Anomaly Detection
 **Stack:** Core Java · OOP · Data Structures & Algorithms
-* Built a multi-account banking engine supporting 3 account types with thread-safe balance operations tested across 12+ concurrency and boundary edge cases.
-* Implemented Graph Depth-First Search (`O(V + E)`) to detect suspicious multi-hop fund-transfer cycles and Priority Queues with custom Comparators for transaction risk scoring.
+- Built a multi-account banking engine supporting 3 account types with thread-safe balance operations tested across 12+ concurrency and boundary edge cases.
+- Implemented Graph Depth-First Search (`O(V + E)`) to detect suspicious multi-hop fund-transfer cycles and Priority Queues with custom Comparators for transaction risk scoring.
 
-#### 3. Crop Recommendation System
-**Stack:** Python · Scikit-Learn · Random Forest
-* Developed a supervised machine learning pipeline using the Random Forest classifier to recommend optimal crops from soil and environmental parameters.
+#### 3. AI-Based Resume Screening
+**Stack:** Python · NLP · Scikit-Learn · Jupyter Notebook
+- Built an automated resume screening pipeline using text preprocessing, TF-IDF vectorization, and similarity/classification scoring to rank candidate resumes against job descriptions.
 
 ---
 
 ### Certifications
 
-* **Java – Gen AI Bootcamp**
-* **Python for Data Structures**
+- **Java – Gen AI Bootcamp**
+- **Python for Data Structures**
